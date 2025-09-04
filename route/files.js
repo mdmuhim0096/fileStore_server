@@ -31,7 +31,7 @@ const uploadToCloudinary = (buffer, folder = "uploads", resourceType) => {
 // Upload Multiple Files
 // -------------------------
 
-router.post("/uploads", upload.array("files", 20), async (req, res) => {
+router.post("/uploads", upload.array("files", 200), async (req, res) => {
   try {
 
     const { resourceType } = req.body;
